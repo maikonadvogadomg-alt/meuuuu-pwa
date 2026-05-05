@@ -1,2 +1,2 @@
-# meuuuu-pwa
-PWA publicado pelo APK Builder
+# devmobile-ide
+DevMobile IDE — IDE no Celular
